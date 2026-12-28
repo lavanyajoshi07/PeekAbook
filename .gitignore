@@ -1,13 +1,16 @@
-# Environment files
+# Environment files & secrets
 .env
-.env.local
-.env.*.local
+.env.*
 !.env.example
+*.pem
+*.key
 
 # Node.js / Next.js
 node_modules/
 .next/
 out/
+dist/
+build/
 
 # Python
 __pycache__/
